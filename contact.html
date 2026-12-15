@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Satellite Specialists Orillia — (437) 225-1540</title>
+  <meta name="description" content="Contact Satellite Specialists in Orillia. Call (437) 225-1540 or visit us at 47 Lankin Blvd, Orillia, ON. Serving Simcoe County and Muskoka." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0A1628', light: '#112240', medium: '#1a3a5c' },
+            signal: { DEFAULT: '#2563EB', light: '#3b82f6' },
+            spark: { DEFAULT: '#F97316', light: '#fb923c' },
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4 { font-family: 'Montserrat', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-sm border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#2563EB" stroke-width="1.5"/><path d="M7 14 Q10 7 14 7 Q18 7 21 14" stroke="#F97316" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M5 14 Q9 4 14 4 Q19 4 23 14" stroke="#2563EB" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/><circle cx="14" cy="14" r="2.5" fill="#F97316"/></svg>
+        <span class="font-heading font-800 text-white text-lg leading-tight">Satellite<br/><span class="text-signal text-sm font-600 leading-none">SPECIALISTS</span></span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-body font-500 text-white/80">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <a href="services.html" class="hover:text-white transition-colors">Services</a>
+        <a href="service-areas.html" class="hover:text-white transition-colors">Service Areas</a>
+        <a href="contact.html" class="text-spark font-600">Contact</a>
+        <a href="tel:+14372251540" class="ml-2 bg-spark hover:bg-spark/90 text-white font-700 font-heading px-4 py-2 rounded-lg transition-colors text-sm">(437) 225-1540</a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-white p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-navy border-t border-white/10 px-4 py-4 space-y-3">
+      <a href="index.html" class="block text-white/80 hover:text-white font-body">Home</a>
+      <a href="services.html" class="block text-white/80 hover:text-white font-body">Services</a>
+      <a href="service-areas.html" class="block text-white/80 hover:text-white font-body">Service Areas</a>
+      <a href="contact.html" class="block text-spark font-600 font-body">Contact</a>
+      <a href="tel:+14372251540" class="block bg-spark text-white font-heading font-700 text-center px-4 py-2 rounded-lg">Call (437) 225-1540</a>
+    </div>
+  </nav>
+  <script>document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));</script>
+
+  <!-- HEADER -->
+  <section class="bg-navy pt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20">
+      <p class="text-signal font-heading font-700 text-xs uppercase tracking-widest mb-3">Get In Touch</p>
+      <h1 class="font-heading font-900 text-white text-4xl sm:text-5xl mb-4">Contact Us</h1>
+      <p class="text-white/60 font-body text-lg max-w-xl">The fastest way to reach us is a phone call. We'll answer your questions, discuss your project, and get you on the schedule.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT MAIN -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-2 gap-12">
+
+        <!-- Contact info -->
+        <div>
+          <h2 class="font-heading font-800 text-navy text-2xl mb-8">How to Reach Us</h2>
+
+          <div class="space-y-6">
+            <!-- Phone -->
+            <div class="flex items-start gap-4 p-5 bg-spark/5 border border-spark/20 rounded-2xl">
+              <div class="w-12 h-12 rounded-xl bg-spark flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="font-heading font-700 text-navy text-sm mb-1">Phone (Preferred)</p>
+                <a href="tel:+14372251540" class="text-spark font-heading font-800 text-2xl hover:text-spark/80 transition-colors">(437) 225-1540</a>
+                <p class="text-gray-400 text-sm font-body mt-1">Call or text — we typically respond same day.</p>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="flex items-start gap-4 p-5 bg-slate-50 border border-slate-100 rounded-2xl">
+              <div class="w-12 h-12 rounded-xl bg-navy flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="font-heading font-700 text-navy text-sm mb-1">Location</p>
+                <p class="text-gray-700 font-body">47 Lankin Blvd<br/>Orillia, ON L3V 6T1</p>
+                <a href="https://maps.google.com/?q=47+Lankin+Blvd+Orillia+ON" target="_blank" rel="noopener" class="text-signal text-sm font-body hover:underline mt-1 inline-block">Get directions →</a>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="flex items-start gap-4 p-5 bg-slate-50 border border-slate-100 rounded-2xl">
+              <div class="w-12 h-12 rounded-xl bg-signal flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <p class="font-heading font-700 text-navy text-sm mb-2">Hours</p>
+                <div class="space-y-1 text-sm font-body">
+                  <div class="flex justify-between gap-8">
+                    <span class="text-gray-500">Monday – Friday</span>
+                    <span class="text-navy font-600">7:00 AM – 5:00 PM</span>
+                  </div>
+                  <div class="flex justify-between gap-8">
+                    <span class="text-gray-500">Saturday – Sunday</span>
+                    <span class="text-navy font-600">By appointment</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google rating badge -->
+          <div class="mt-8 p-4 border border-slate-100 rounded-xl flex items-center gap-3 bg-slate-50">
+            <div class="flex text-yellow-400">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 text-gray-300" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <div>
+              <p class="text-navy font-heading font-700 text-sm">4.0 / 5 on Google</p>
+              <p class="text-gray-400 text-xs font-body">Based on 4 reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div>
+          <h2 class="font-heading font-800 text-navy text-2xl mb-8">Send a Message</h2>
+          <form id="contactForm" class="space-y-4" action="https://formspree.io/f/mnjyzpdz" method="POST">
+            <input type="hidden" name="_subject" value="New message from Satellite Specialists website" />
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-navy font-heading font-600 text-sm mb-2" for="name">Your Name</label>
+                <input id="name" name="name" type="text" placeholder="John Smith" required
+                  class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-body text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent transition-all" />
+              </div>
+              <div>
+                <label class="block text-navy font-heading font-600 text-sm mb-2" for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="(705) 555-0100"
+                  class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-body text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent transition-all" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-navy font-heading font-600 text-sm mb-2" for="email">Email Address</label>
+              <input id="email" name="email" type="email" placeholder="john@example.com" required
+                class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-body text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent transition-all" />
+            </div>
+            <div>
+              <label class="block text-navy font-heading font-600 text-sm mb-2" for="service">Service Needed</label>
+              <select id="service" name="service"
+                class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-body text-gray-700 focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent transition-all bg-white">
+                <option value="">Select a service...</option>
+                <option>Satellite TV Installation</option>
+                <option>Satellite TV Repair / Re-alignment</option>
+                <option>Cell Signal Booster</option>
+                <option>Security Camera Installation</option>
+                <option>Not sure — I need advice</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-navy font-heading font-600 text-sm mb-2" for="location">Your Location / Town</label>
+              <input id="location" name="location" type="text" placeholder="e.g. Barrie, Gravenhurst, Orillia..."
+                class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-body text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent transition-all" />
+            </div>
+            <div>
+              <label class="block text-navy font-heading font-600 text-sm mb-2" for="message">Tell us about your project</label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe your signal problem or what you'd like installed..."
+                class="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm font-body text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-signal focus:border-transparent transition-all resize-none"></textarea>
+            </div>
+            <button id="submitBtn" type="submit"
+              class="w-full bg-spark hover:bg-spark/90 text-white font-heading font-700 text-base px-6 py-4 rounded-xl transition-all shadow-md shadow-spark/20">
+              Send Message
+            </button>
+            <div id="errorMsg" class="hidden bg-red-50 border border-red-200 rounded-xl p-4 text-center">
+              <p class="text-red-700 text-sm font-body">Something went wrong — please try again or call <a href="tel:+14372251540" class="underline">(437) 225-1540</a>.</p>
+            </div>
+            <p class="text-gray-400 text-xs font-body text-center">Or call directly: <a href="tel:+14372251540" class="text-signal hover:underline">(437) 225-1540</a> — usually faster.</p>
+          </form>
+          <!-- Success message (hidden by default) -->
+          <div id="successMsg" class="hidden mt-4 bg-green-50 border border-green-200 rounded-xl p-5 text-center">
+            <svg class="w-10 h-10 text-green-500 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <p class="font-heading font-700 text-green-800 text-base">Message sent!</p>
+            <p class="text-green-600 text-sm font-body mt-1">We'll get back to you shortly. For urgent matters, call <a href="tel:+14372251540" class="underline">(437) 225-1540</a>.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="bg-navy border-t border-white/10 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#2563EB" stroke-width="1.5"/><path d="M7 14 Q10 7 14 7 Q18 7 21 14" stroke="#F97316" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M5 14 Q9 4 14 4 Q19 4 23 14" stroke="#2563EB" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/><circle cx="14" cy="14" r="2.5" fill="#F97316"/></svg>
+            <span class="font-heading font-700 text-white text-base">Satellite Specialists</span>
+          </div>
+          <p class="text-white/50 text-sm font-body leading-relaxed">Professional satellite, cell booster &amp; security camera installation in Orillia and across Central Ontario.</p>
+        </div>
+        <div>
+          <h4 class="font-heading font-700 text-white text-sm mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-white/50 text-sm font-body">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="service-areas.html" class="hover:text-white transition-colors">Service Areas</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-700 text-white text-sm mb-4">Contact</h4>
+          <ul class="space-y-2 text-white/50 text-sm font-body">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><a href="tel:+14372251540" class="hover:text-white transition-colors">(437) 225-1540</a></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span>47 Lankin Blvd<br/>Orillia, ON L3V 6T1</span></li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>7 days · 7:00 AM – 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2">
+        <p class="text-white/30 text-xs font-body">© 2025 Satellite Specialists. All rights reserved.</p>
+        <p style="font-size:.75rem;color:rgba(255,255,255,.35);margin:0">Created by <a href="https://muskokadigitalboost.ca" target="_blank" rel="noopener" style="color:rgba(255,255,255,.4)">Muskoka Digital Boost</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const btn = document.getElementById('submitBtn');
+    const successMsg = document.getElementById('successMsg');
+    const errorMsg = document.getElementById('errorMsg');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      errorMsg.classList.add('hidden');
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+          form.classList.add('hidden');
+          successMsg.classList.remove('hidden');
+        } else {
+          throw new Error();
+        }
+      } catch {
+        errorMsg.classList.remove('hidden');
+        btn.disabled = false;
+        btn.textContent = 'Send Message';
+      }
+    });
+  </script>
+</body>
+</html>

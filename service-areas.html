@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Areas | Satellite Specialists — Orillia, Barrie, Simcoe County & Muskoka</title>
+  <meta name="description" content="Satellite Specialists serves Orillia, Barrie, Midland, Collingwood, Gravenhurst, Bracebridge, and all of Simcoe County and Muskoka. Satellite TV, cell boosters & security cameras. Call (437) 225-1540." />
+  <meta property="og:title" content="Service Areas | Satellite Specialists" />
+  <meta property="og:description" content="Serving Orillia, Barrie, Simcoe County, and Muskoka. Professional satellite TV, cell booster, and security camera installation across Central Ontario." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0A1628', light: '#112240', medium: '#1a3a5c' },
+            signal: { DEFAULT: '#2563EB', light: '#3b82f6' },
+            spark: { DEFAULT: '#F97316', light: '#fb923c' },
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4 { font-family: 'Montserrat', sans-serif; }
+    .areas-hero-bg {
+      background-image: linear-gradient(to right, rgba(10,22,40,0.92) 0%, rgba(10,22,40,0.70) 55%, rgba(10,22,40,0.40) 100%),
+        url('90af974e-958d-4690-b6cf-960595b232bc.jpg');
+      background-size: cover;
+      background-position: center 40%;
+    }
+    .region-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .region-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(10,22,40,0.12); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Satellite Specialists",
+    "telephone": "+14372251540",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "47 Lankin Blvd",
+      "addressLocality": "Orillia",
+      "addressRegion": "ON",
+      "postalCode": "L3V 6T1",
+      "addressCountry": "CA"
+    },
+    "areaServed": [
+      "Orillia", "Barrie", "Midland", "Collingwood", "Wasaga Beach",
+      "Penetanguishene", "Alliston", "Bradford", "Innisfil", "Springwater",
+      "Gravenhurst", "Bracebridge", "Huntsville", "Port Carling", "Muskoka",
+      "Simcoe County", "Oro-Medonte", "Coldwater", "Washago", "Rama"
+    ]
+  }
+  </script>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-sm border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center gap-2">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#2563EB" stroke-width="1.5"/><path d="M7 14 Q10 7 14 7 Q18 7 21 14" stroke="#F97316" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M5 14 Q9 4 14 4 Q19 4 23 14" stroke="#2563EB" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/><circle cx="14" cy="14" r="2.5" fill="#F97316"/></svg>
+        <span class="font-heading font-800 text-white text-lg leading-tight">Satellite<br/><span class="text-signal text-sm font-600 leading-none">SPECIALISTS</span></span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-body font-500 text-white/80">
+        <a href="index.html" class="hover:text-white transition-colors">Home</a>
+        <a href="services.html" class="hover:text-white transition-colors">Services</a>
+        <a href="service-areas.html" class="text-spark font-600">Service Areas</a>
+        <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+        <a href="tel:+14372251540" class="ml-2 bg-spark hover:bg-spark/90 text-white font-700 font-heading px-4 py-2 rounded-lg transition-colors text-sm">(437) 225-1540</a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-white p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-navy border-t border-white/10 px-4 py-4 space-y-3">
+      <a href="index.html" class="block text-white/80 hover:text-white font-body">Home</a>
+      <a href="services.html" class="block text-white/80 hover:text-white font-body">Services</a>
+      <a href="service-areas.html" class="block text-spark font-600 font-body">Service Areas</a>
+      <a href="contact.html" class="block text-white/80 hover:text-white font-body">Contact</a>
+      <a href="tel:+14372251540" class="block bg-spark text-white font-heading font-700 text-center px-4 py-2 rounded-lg">Call (437) 225-1540</a>
+    </div>
+  </nav>
+  <script>document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));</script>
+
+  <!-- HERO -->
+  <section class="areas-hero-bg pt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 md:py-28">
+      <p class="text-signal font-heading font-700 text-xs uppercase tracking-widest mb-3">Where We Work</p>
+      <h1 class="font-heading font-900 text-white text-4xl sm:text-5xl md:text-6xl mb-5 leading-tight">
+        From Orillia<br/>to Muskoka<br/><span class="text-spark">and everywhere between.</span>
+      </h1>
+      <p class="text-white/65 font-body text-lg max-w-xl mb-8 leading-relaxed">Based in Orillia, we cover all of Simcoe County and the Muskoka region. Rural homes, lakeside cottages, farms, and downtown businesses — if you need a signal, we can get to you.</p>
+      <div class="flex flex-wrap gap-3">
+        <a href="#orillia" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white text-sm font-body px-4 py-2 rounded-full transition-colors">Orillia</a>
+        <a href="#barrie" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white text-sm font-body px-4 py-2 rounded-full transition-colors">Barrie</a>
+        <a href="#simcoe" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white text-sm font-body px-4 py-2 rounded-full transition-colors">Simcoe County</a>
+        <a href="#muskoka" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white text-sm font-body px-4 py-2 rounded-full transition-colors">Muskoka</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK STATS BAR -->
+  <section class="bg-navy-light border-y border-white/10 py-5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-wrap items-center justify-center md:justify-between gap-6 text-white/80 text-sm font-body">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-spark flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Based in <strong class="text-white">Orillia, ON</strong></span>
+        </div>
+        <div class="hidden md:block w-px h-5 bg-white/20"></div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-signal flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          <span>Covering <strong class="text-white">2 regions</strong> — Simcoe County & Muskoka</span>
+        </div>
+        <div class="hidden md:block w-px h-5 bg-white/20"></div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-spark flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          <span>Same-week availability — <strong class="text-white">call to schedule</strong></span>
+        </div>
+        <div class="hidden md:block w-px h-5 bg-white/20"></div>
+        <a href="tel:+14372251540" class="flex items-center gap-2 text-spark font-heading font-700 hover:text-spark/80 transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          (437) 225-1540
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGION CARDS -->
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-14">
+        <p class="text-signal font-heading font-700 text-sm uppercase tracking-widest mb-3">Our Coverage</p>
+        <h2 class="font-heading font-800 text-navy text-3xl sm:text-4xl mb-4">Four regions, one team.</h2>
+        <p class="text-gray-500 font-body max-w-xl mx-auto">We know the terrain, the signal challenges, and the properties across all of Central Ontario. Here's where we work.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <!-- Orillia -->
+        <div id="orillia" class="region-card bg-navy rounded-2xl p-8 text-white scroll-mt-24">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <div class="inline-flex items-center gap-2 bg-spark/20 text-spark text-xs font-heading font-700 uppercase tracking-widest px-3 py-1.5 rounded-full mb-4">
+                <span class="w-2 h-2 rounded-full bg-spark"></span>
+                Home Base
+              </div>
+              <h3 class="font-heading font-800 text-white text-2xl">Orillia</h3>
+            </div>
+            <svg class="w-10 h-10 text-spark/40 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="text-white/65 font-body text-sm leading-relaxed mb-5">Our home turf. We know Orillia's neighbourhoods, buildings, and surrounding properties inside out. Full coverage for all of Orillia and the communities that surround it.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Orillia</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Washago</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Coldwater</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Rama</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Oro-Medonte</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Hawkestone</span>
+          </div>
+          <div class="border-t border-white/10 pt-5 space-y-2">
+            <p class="text-white/50 text-xs font-heading font-700 uppercase tracking-widest mb-3">Services Available</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/70"><svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Satellite TV</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/70"><svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Cell Signal Boosters</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/70"><svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Security Cameras</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Barrie -->
+        <div id="barrie" class="region-card bg-signal rounded-2xl p-8 text-white scroll-mt-24">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <div class="inline-flex items-center gap-2 bg-white/15 text-white text-xs font-heading font-700 uppercase tracking-widest px-3 py-1.5 rounded-full mb-4">
+                <span class="w-2 h-2 rounded-full bg-white"></span>
+                Now Fully Serving
+              </div>
+              <h3 class="font-heading font-800 text-white text-2xl">Barrie & Area</h3>
+            </div>
+            <svg class="w-10 h-10 text-white/25 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="text-white/80 font-body text-sm leading-relaxed mb-5">We've expanded fully into the Barrie market. The city and all surrounding townships — from satellite TV installs in newer subdivisions to cell boosters in rural properties on the outskirts.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="bg-white/15 border border-white/20 text-white/80 text-xs font-body px-2.5 py-1 rounded-full">Barrie</span>
+            <span class="bg-white/15 border border-white/20 text-white/80 text-xs font-body px-2.5 py-1 rounded-full">Innisfil</span>
+            <span class="bg-white/15 border border-white/20 text-white/80 text-xs font-body px-2.5 py-1 rounded-full">Springwater</span>
+            <span class="bg-white/15 border border-white/20 text-white/80 text-xs font-body px-2.5 py-1 rounded-full">Essa</span>
+            <span class="bg-white/15 border border-white/20 text-white/80 text-xs font-body px-2.5 py-1 rounded-full">Stroud</span>
+            <span class="bg-white/15 border border-white/20 text-white/80 text-xs font-body px-2.5 py-1 rounded-full">Angus</span>
+          </div>
+          <div class="border-t border-white/15 pt-5 space-y-2">
+            <p class="text-white/60 text-xs font-heading font-700 uppercase tracking-widest mb-3">Services Available</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/80"><svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Satellite TV</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/80"><svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Cell Signal Boosters</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/80"><svg class="w-3.5 h-3.5 text-white" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Security Cameras</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simcoe County -->
+        <div id="simcoe" class="region-card bg-slate-50 border border-slate-100 rounded-2xl p-8 scroll-mt-24">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <div class="inline-flex items-center gap-2 bg-signal/10 text-signal text-xs font-heading font-700 uppercase tracking-widest px-3 py-1.5 rounded-full mb-4">
+                <span class="w-2 h-2 rounded-full bg-signal"></span>
+                Full Coverage
+              </div>
+              <h3 class="font-heading font-800 text-navy text-2xl">Simcoe County</h3>
+            </div>
+            <svg class="w-10 h-10 text-signal/20 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+          </div>
+          <p class="text-gray-500 font-body text-sm leading-relaxed mb-5">From Collingwood ski country to the shores of Georgian Bay to the southern farming communities — we cover all of Simcoe County. Whether it's a rural property that cable skipped over or a cottage on a back road, we've been there.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Midland</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Penetanguishene</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Collingwood</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Wasaga Beach</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Alliston</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Bradford</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">New Tecumseth</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Stayner</span>
+            <span class="bg-white border border-slate-200 text-gray-600 text-xs font-body px-2.5 py-1 rounded-full">Elmvale</span>
+          </div>
+          <div class="border-t border-slate-200 pt-5">
+            <p class="text-gray-400 text-xs font-heading font-700 uppercase tracking-widest mb-3">Services Available</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="flex items-center gap-1.5 text-xs font-body text-gray-600"><svg class="w-3.5 h-3.5 text-signal" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Satellite TV</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-gray-600"><svg class="w-3.5 h-3.5 text-signal" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Cell Signal Boosters</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-gray-600"><svg class="w-3.5 h-3.5 text-signal" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Security Cameras</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Muskoka -->
+        <div id="muskoka" class="region-card bg-navy-light border border-white/10 rounded-2xl p-8 text-white scroll-mt-24" style="background-color:#112240;">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <div class="inline-flex items-center gap-2 bg-spark/20 text-spark text-xs font-heading font-700 uppercase tracking-widest px-3 py-1.5 rounded-full mb-4">
+                <span class="w-2 h-2 rounded-full bg-spark"></span>
+                Cottage Country
+              </div>
+              <h3 class="font-heading font-800 text-white text-2xl">Muskoka Region</h3>
+            </div>
+            <svg class="w-10 h-10 text-spark/25 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <p class="text-white/65 font-body text-sm leading-relaxed mb-5">Muskoka is where signal problems hit hardest — granite rock, heavy bush, distance from towers, and thick cottage walls. Cell signal boosters are our most requested service in this region. We know what works here.</p>
+          <div class="flex flex-wrap gap-2 mb-6">
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Gravenhurst</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Bracebridge</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Huntsville</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Port Carling</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Bala</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Dorset</span>
+            <span class="bg-white/10 border border-white/15 text-white/70 text-xs font-body px-2.5 py-1 rounded-full">Windermere</span>
+          </div>
+          <div class="border-t border-white/10 pt-5">
+            <p class="text-white/40 text-xs font-heading font-700 uppercase tracking-widest mb-3">Services Available</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/70"><svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Satellite TV</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/70"><svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Cell Signal Boosters</span>
+              <span class="flex items-center gap-1.5 text-xs font-body text-white/70"><svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>Security Cameras</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COTTAGE COUNTRY CALLOUT -->
+  <section class="py-20 bg-slate-50 border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-signal font-heading font-700 text-sm uppercase tracking-widest mb-3">Why Cottage Country Is Different</p>
+          <h2 class="font-heading font-800 text-navy text-3xl sm:text-4xl mb-6">Rural properties need<br/>a different approach.</h2>
+          <p class="text-gray-500 font-body leading-relaxed mb-6">Cottage country isn't like the city. Cell towers are fewer and farther apart. Buildings are built with thick logs and granite foundations that kill cell signal. And satellite dish alignment at a remote property on a lake is a different job than a suburban rooftop.</p>
+          <p class="text-gray-500 font-body leading-relaxed mb-8">We've worked on hundreds of rural and seasonal properties across Simcoe County and Muskoka. We know what equipment works in these conditions, how to route cable cleanly in older cottage builds, and how to verify signal properly before we leave.</p>
+          <div class="space-y-3">
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-spark/15 flex-shrink-0 flex items-center justify-center mt-0.5">
+                <svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <p class="text-gray-600 text-sm font-body">Experience with log cabins, stone cottages, and timber-frame builds where signal penetration is the core challenge</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-spark/15 flex-shrink-0 flex items-center justify-center mt-0.5">
+                <svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <p class="text-gray-600 text-sm font-body">Security camera setup for seasonal properties you monitor remotely all year</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-spark/15 flex-shrink-0 flex items-center justify-center mt-0.5">
+                <svg class="w-3.5 h-3.5 text-spark" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <p class="text-gray-600 text-sm font-body">Satellite alignment in areas with tree coverage and tricky sightlines</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-2xl">
+          <img
+            src="https://images.unsplash.com/photo-1502209524164-acea936639a2?auto=format&fit=crop&w=900&q=80"
+            alt="Lakeside cottage in Ontario cottage country"
+            width="900" height="600"
+            loading="lazy"
+            class="w-full h-72 md:h-[420px] object-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="py-16 bg-white border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="text-signal font-heading font-700 text-sm uppercase tracking-widest mb-3">Find Us</p>
+        <h2 class="font-heading font-800 text-navy text-2xl sm:text-3xl mb-3">Based in Orillia</h2>
+        <p class="text-gray-500 font-body max-w-md mx-auto">47 Lankin Blvd, Orillia, ON L3V 6T1 — centrally located to reach all of Simcoe County and Muskoka.</p>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-100">
+        <iframe
+          title="Satellite Specialists Orillia location map"
+          src="https://maps.google.com/maps?q=47+Lankin+Blvd,+Orillia,+ON+L3V+6T1,+Canada&output=embed&z=10"
+          width="100%" height="440"
+          style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOT SURE? -->
+  <section class="py-16 bg-navy text-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="font-heading font-800 text-3xl sm:text-4xl mb-4">Don't see your town listed?</h2>
+      <p class="text-white/60 font-body text-lg mb-8 leading-relaxed">Our service area is flexible and we regularly travel to rural properties throughout Central Ontario. If you're somewhere in the region, there's a good chance we can come to you — just call and ask.</p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="tel:+14372251540" class="inline-flex items-center justify-center gap-2 bg-spark hover:bg-spark/90 text-white font-heading font-700 px-7 py-4 rounded-xl transition-all shadow-md shadow-spark/20">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          Call (437) 225-1540
+        </a>
+        <a href="contact.html" class="inline-flex items-center justify-center gap-2 border border-white/30 hover:border-white/60 text-white font-heading font-600 px-7 py-4 rounded-xl transition-all">
+          Send a Message
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy border-t border-white/10 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#2563EB" stroke-width="1.5"/><path d="M7 14 Q10 7 14 7 Q18 7 21 14" stroke="#F97316" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M5 14 Q9 4 14 4 Q19 4 23 14" stroke="#2563EB" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/><circle cx="14" cy="14" r="2.5" fill="#F97316"/></svg>
+            <span class="font-heading font-700 text-white text-base">Satellite Specialists</span>
+          </div>
+          <p class="text-white/50 text-sm font-body leading-relaxed">Professional satellite, cell booster &amp; security camera installation in Orillia and across Central Ontario.</p>
+        </div>
+        <div>
+          <h4 class="font-heading font-700 text-white text-sm mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-white/50 text-sm font-body">
+            <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="service-areas.html" class="hover:text-white transition-colors">Service Areas</a></li>
+            <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-700 text-white text-sm mb-4">Contact</h4>
+          <ul class="space-y-2 text-white/50 text-sm font-body">
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg><a href="tel:+14372251540" class="hover:text-white transition-colors">(437) 225-1540</a></li>
+            <li class="flex items-start gap-2"><svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg><span>47 Lankin Blvd<br/>Orillia, ON L3V 6T1</span></li>
+            <li class="flex items-center gap-2"><svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>7 days · 7:00 AM – 5:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2">
+        <p class="text-white/30 text-xs font-body">© 2025 Satellite Specialists. All rights reserved.</p>
+        <p style="font-size:.75rem;color:rgba(255,255,255,.35);margin:0">Created by <a href="https://muskokadigitalboost.ca" target="_blank" rel="noopener" style="color:rgba(255,255,255,.4)">Muskoka Digital Boost</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
