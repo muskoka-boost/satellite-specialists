@@ -1,6 +1,25 @@
 (() => {
   document.documentElement.classList.add('js');
 
+  // Intro plays once per visit, not on every page load.
+  const intro = document.querySelector('.cinema-intro');
+  if (intro) {
+    try {
+      if (sessionStorage.getItem('introSeen')) intro.remove();
+      else sessionStorage.setItem('introSeen', '1');
+    } catch { /* storage blocked: just play it */ }
+  }
+
+  // Mobile menu.
+  const top = document.querySelector('.top');
+  const menuBtn = document.querySelector('.menu-btn');
+  if (top && menuBtn) {
+    menuBtn.addEventListener('click', () => {
+      const open = top.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
+
   // Reveal photos + booster as they enter (content is visible without JS).
   const targets = document.querySelectorAll('.reveal, .booster');
   if ('IntersectionObserver' in window) {
@@ -14,15 +33,19 @@
     targets.forEach((t) => t.classList.add('in'));
   }
 
-  // "Book" links preselect the service in the form.
+  const yr = document.getElementById('yr');
+  if (yr) yr.textContent = new Date().getFullYear();
+
+  // ---- Contact page only ----
   const form = document.getElementById('msg-form');
-  document.querySelectorAll('[data-service]').forEach((a) => {
-    a.addEventListener('click', () => {
-      const want = a.dataset.service.toLowerCase();
-      const opt = [...form.service.options].find((o) => o.text.toLowerCase().startsWith(want.split(' ')[0]) && o.text.toLowerCase().includes(want.split(' ').pop()));
-      if (opt) form.service.value = opt.text;
-    });
-  });
+  if (!form) return;
+
+  // contact.html?service=Starlink%20install preselects the service.
+  const want = new URLSearchParams(location.search).get('service');
+  if (want) {
+    const opt = [...form.service.options].find((o) => o.text.toLowerCase() === want.toLowerCase());
+    if (opt) form.service.value = opt.text;
+  }
 
   // Form writes a text message; nothing is sent to a server.
   const out = document.getElementById('form-out');
@@ -38,6 +61,7 @@
       `Hi Satellite Specialists, this is ${name}.`,
       `I need: ${d.get('service')}.`,
       d.get('town') ? `Location: ${d.get('town').trim()}.` : '',
+      d.get('water') ? 'It is a water-access / island property.' : '',
       d.get('details') ? d.get('details').trim() : ''
     ].filter(Boolean);
     const text = lines.join('\n');
@@ -50,6 +74,4 @@
     try { await navigator.clipboard.writeText(msg.value); e.target.textContent = 'Copied'; }
     catch { msg.select(); }
   });
-
-  document.getElementById('yr').textContent = new Date().getFullYear();
 })();
