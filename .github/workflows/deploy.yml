@@ -1,0 +1,58 @@
+name: Deploy to cPanel (FTP)
+
+# Every push to main uploads the changed files to satellitespecialists.ca.
+# Can also be run by hand from the Actions tab ("Run workflow").
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Never let two deploys upload at the same time.
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Check the FTP password secret is set
+        env:
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          if [ -z "$FTP_PASSWORD" ]; then
+            echo "::error::Missing secret FTP_PASSWORD. Add it under Settings -> Environments -> production (or Settings -> Secrets and variables -> Actions)."
+            exit 1
+          fi
+
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Upload changed files over FTPS
+        # v4.4.0, pinned to its commit
+        uses: SamKirkland/FTP-Deploy-Action@3a9c65ae0fc12ac924ccef8afc26941cc43aad0b
+        with:
+          server: ftp.satellitespecialists.ca
+          username: yaberdaber@satellitespecialists.ca
+          # The only secret: Settings -> Environments -> production -> FTP_PASSWORD
+          password: ${{ secrets.FTP_PASSWORD }}
+          # Encrypted FTP. Change to "ftp" only if the host refuses FTPS.
+          protocol: ftps
+          port: 21
+          local-dir: ./
+          # Folder the site is served from, relative to the FTP account's home.
+          # Defaults to public_html/. Override with the repo variable FTP_SERVER_DIR
+          # (e.g. "satellitespecialists.ca/" for an addon domain, or "./" if the
+          # FTP account is already locked to the web root).
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
+          # Repo files that must never be uploaded to the live site.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            DEPLOY.md
