@@ -44,11 +44,9 @@ jobs:
           protocol: ftps
           port: 21
           local-dir: ./
-          # Folder the site is served from, relative to the FTP account's home.
-          # Defaults to public_html/. Override with the repo variable FTP_SERVER_DIR
-          # (e.g. "satellitespecialists.ca/" for an addon domain, or "./" if the
-          # FTP account is already locked to the web root).
-          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
+          # The FTP account's home is the cPanel account root; the site is served
+          # from public_html inside it.
+          server-dir: public_html/
           # Repo files that must never be uploaded to the live site.
           exclude: |
             **/.git*

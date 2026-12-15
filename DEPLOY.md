@@ -12,11 +12,8 @@ Every push to `main` uploads the changed files to the live site over FTPS
 2. **GitHub → repo Settings → Environments → New environment** named `production`.
    Add one environment secret, `FTP_PASSWORD`, with that FTP account's password.
    It is the only secret; the server and username are plain text in the workflow.
-3. **Upload folder.** The workflow uploads to `public_html/` relative to the FTP
-   account's home. If the FTP account's directory *is* the web root already, add a
-   repo variable (Settings → Secrets and variables → Actions → Variables)
-   `FTP_SERVER_DIR` = `./`. For an addon domain on another cPanel, set it to that
-   domain's folder (e.g. `satellitespecialists.ca/`).
+3. **Upload folder.** The FTP account's home is the cPanel account root, so the
+   workflow uploads into `public_html/` inside it (`server-dir` in the workflow).
 4. **Actions → Deploy to cPanel (FTP) → Run workflow** to do the first upload.
 
 ## Day to day
